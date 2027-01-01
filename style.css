@@ -373,6 +373,12 @@ header { gap: .55rem; }
 @media (max-width: 21.5rem) { .bar a { padding: .45rem .5rem; font-size: .9375rem; } .other { padding: 0 .7rem; font-size: .9375rem; } }
 
 .soon { opacity: .62; }
+/* Windows that are not wide, such as on an iPad */
+@media (min-width: 58.01rem) and (max-width: 84rem) {
+  .left, .right { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; }
+  .fan .phone { --h: min(74vh, 44rem, 44vw); }
+  .pair .phone { --h: min(68vh, 41rem, 36vw); }
+}
 /* Small phones */
 @media (max-width: 58rem) and (max-height: 44rem) {
   .scene { padding-top: 4.5rem; }
