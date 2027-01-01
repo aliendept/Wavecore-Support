@@ -1,226 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wavecore Privacy Policy</title>
-  <meta name="description" content="How Wavecore handles information when you use the app." />
-  <style>
-    @font-face {
-      font-family: 'Dimica';
-      src: url('Dimica-Light.otf') format('opentype');
-      font-weight: 300;
-      font-style: normal;
-      font-display: swap;
-    }
-
-    :root {
-      --bg: #1c1c1e;
-      --text-main: #f5f5f7;
-      --text-muted: #a1a1a6;
-      --accent: #8e8cf0;
-      --glass-bg: rgba(255, 255, 255, 0.02);
-      --glass-border: rgba(255, 255, 255, 0.08);
-      --radius-lg: 32px;
-    }
-
-    * { box-sizing: border-box; }
-    
-    a, button {
-      -webkit-tap-highlight-color: transparent;
-      outline: none;
-    }
-
-    body {
-      margin: 0;
-      font-family: 'Dimica', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 300;
-      background-color: var(--bg);
-      color: var(--text-main);
-      min-height: 100vh;
-      line-height: 1.6;
-      position: relative;
-      overflow-x: hidden;
-    }
-
-    /* Animated Background Orbs */
-    .bg-orbs {
-      position: fixed;
-      top: 0; left: 0; width: 100vw; height: 100vh;
-      pointer-events: none;
-      z-index: -1;
-      overflow: hidden;
-    }
-    .orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(120px);
-      opacity: 0.25;
-      animation: float 20s infinite ease-in-out alternate;
-    }
-    .orb-1 { top: 10%; left: 10%; width: 40vw; height: 40vw; background: rgba(142, 240, 210, 0.1); }
-    .orb-2 { bottom: 20%; right: 10%; width: 50vw; height: 50vw; background: rgba(124, 156, 255, 0.1); animation-delay: -5s; }
-
-    @keyframes float {
-      0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(-5%, -10%) scale(1.05); }
-    }
-
-    .wrap {
-      width: min(calc(100% - 48px), 720px);
-      margin: 0 auto;
-      padding: 100px 0;
-      opacity: 0;
-      animation: fadeIn 1s forwards ease-out;
-    }
-
-    @keyframes fadeIn {
-      to { opacity: 1; transform: translateY(0); }
-      from { opacity: 0; transform: translateY(20px); }
-    }
-
-    .card {
-      background: var(--glass-bg);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--glass-border);
-      border-radius: var(--radius-lg);
-      padding: 56px;
-      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.2);
-    }
-
-    .eyebrow {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 20px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--glass-border);
-      color: var(--text-main);
-      font-size: 12px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-    }
-
-    h1, h2 { font-weight: 300; letter-spacing: -0.02em; margin-top: 0; }
-    h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; margin-bottom: 8px; }
-    h2 { font-size: 22px; margin: 40px 0 16px; border-bottom: 1px solid var(--glass-border); padding-bottom: 12px; }
-    
-    p { color: var(--text-muted); font-size: 16px; margin-bottom: 16px; }
-    a { color: var(--text-main); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.2); transition: border-color 0.3s; }
-    a:hover { border-color: var(--text-main); }
-    
-    .meta { font-size: 14px; color: rgba(255,255,255,0.3); margin-bottom: 40px; }
-    .lead { font-size: 20px; color: var(--text-main); line-height: 1.5; margin-bottom: 40px; }
-
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      margin-top: 48px;
-      padding: 12px 24px;
-      border-radius: 100px;
-      background: transparent;
-      border: 1px solid var(--glass-border);
-      color: var(--text-main);
-      font-size: 15px;
-      transition: background 0.3s;
-    }
-    .back-link:hover {
-      background: rgba(255,255,255,0.05);
-    }
-
-    @media (max-width: 600px) {
-      .wrap { padding: 40px 0; }
-      .card { padding: 32px; border-radius: 24px; }
-      .lead { font-size: 18px; }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy – Wavecore for iPhone and iPad</title>
+  <meta name="description" content="What Wavecore keeps on your iPhone or iPad, what Apple, Google and GitHub get and when, and how to delete your data.">
+  <link rel="canonical" href="https://aliendept.github.io/Wavecore-Support/privacy.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="expect" href="#end" blocking="render">
+  <script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":"header a"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
-  <div class="bg-orbs">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-  </div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <div class="wrap">
-    <div class="card">
-      <div class="eyebrow">Transparency</div>
-      <h1>Wavecore Privacy</h1>
-      <div class="meta">Last updated: August 25, 2026</div>
+  <canvas id="silk" aria-hidden="true"></canvas>
+  <header>
+    <nav class="bar glass" aria-label="Main">
+      <a class="mark" href="index.html"><span>Wavecore</span></a>
+      <a href="privacy.html" aria-current="page"><span>Privacy</span></a>
+      <a href="help.html"><span>Help</span></a>
+    </nav>
+    <a class="other glass" href="/wavecore-for-mac/" aria-label="Wavecore for Mac"><span class="long">Wavecore for </span>Mac</a>
+  </header>
 
-      <p class="lead">
-        Wavecore is designed to play and organize music without requiring an account or uploading your music library to Wavecore servers. This policy explains the limited situations in which information is processed on your device or sent to third-party services.
-      </p>
-
-      <h2>Information Processed on Your Device</h2>
-      <p>
-        Wavecore processes the audio files you choose to import, together with information stored in or associated with those files, such as track title, artist, album, duration, tags, and embedded or selected artwork. This processing supports importing, organizing, displaying, playing, editing, and exporting your music.
-      </p>
-      <p>
-        Imported audio is stored and processed on your device. Wavecore does not upload the imported audio itself to Wavecore servers. Your files may leave the app only when you choose an action such as exporting or sharing them, or when you use a system or third-party service outside Wavecore.
-      </p>
-
-      <h2>Crash and Diagnostic Data</h2>
-      <p>
-        Release versions of Wavecore use Google Firebase Crashlytics to collect crash reports and related diagnostic information automatically. Depending on the event, this information may include stack traces, relevant application state, diagnostic logs, timestamps, app version, device model, operating-system information, and installation or session identifiers generated for crash reporting.
-      </p>
-      <p>
-        This information is used only to identify crashes, diagnose technical problems, measure their impact, and improve the app's stability and performance. Crashlytics reports are not used for advertising or cross-app tracking, and imported audio files are not attached to them. Google processes Crashlytics data on our behalf under its <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a>.
-      </p>
-
-      <h2>User-Initiated Online Searches</h2>
-      <p>
-        Some optional features contact third-party services only after you request them. If you search for or refresh track metadata or artwork, Wavecore sends relevant search terms—such as a track title, artist, or album—to Apple or iTunes search endpoints so that matching information or artwork can be returned. The imported audio file itself is not sent with the search.
-      </p>
-      <p>
-        If you choose to search for lyrics, Wavecore opens a Google search in your browser using a query that contains relevant track metadata, such as the track title and artist. Google and your browser may receive the query and standard network information. Wavecore does not upload the audio file as part of this action.
-      </p>
-      <p>
-        These third parties process information under their own policies. You can review the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for details.
-      </p>
-
-      <h2>Optional Reports You Share with Support</h2>
-      <p>
-        Wavecore may let you create or share a diagnostic report when you ask for support. Sharing is optional and occurs only when you explicitly choose to send the report. A report may contain technical information relevant to the issue, such as app and operating-system versions, device characteristics, app state, settings, and recent diagnostic logs. Information you add to an email or support message is also included in your communication.
-      </p>
-      <p>
-        Support information is used to investigate and respond to your request. Before sending a report, you control whether to share it and which available destination to use.
-      </p>
-
-      <h2>Accounts, Advertising, and Tracking</h2>
-      <p>
-        Wavecore does not require or provide a Wavecore account. The app does not display third-party advertising, use Apple's advertising identifier (IDFA), request App Tracking Transparency permission, or track you across apps and websites for advertising. We do not sell personal information or music-library data.
-      </p>
-
-      <h2>Third-Party Services and Data Sharing</h2>
-      <p>
-        Wavecore shares information only as needed for the features described above: with Google Firebase Crashlytics for crash reporting and diagnostics; with Apple or iTunes endpoints for user-requested metadata and artwork searches; and with Google Search and your browser when you request a lyrics search. Apple also processes App Store purchases and restores through StoreKit; Wavecore receives transaction and entitlement status but not your full payment-card details.
-      </p>
-      <p>
-        We may disclose support communications or diagnostic information if reasonably necessary to comply with applicable law, protect users, or maintain the security and integrity of Wavecore. We do not otherwise disclose imported audio or track metadata to third parties for their own advertising purposes.
-      </p>
-
-      <h2>Retention and Your Choices</h2>
-      <p>
-        Imported audio, metadata, artwork, and related app data remain on your device until you remove them through the app, delete the app, or manage them using available device controls. User-initiated search information is handled by the relevant third party under its own retention practices. Crashlytics data is retained according to Google's Firebase retention practices.
-      </p>
-      <p>
-        Diagnostic reports and support communications that you voluntarily send are kept only as long as reasonably necessary to investigate and respond to your request, maintain appropriate records, protect the app and its users, and meet legal obligations. You may contact us to ask about or request deletion of information you sent directly to support, subject to applicable legal and security requirements.
-      </p>
-
-      <h2>Changes to This Policy</h2>
-      <p>
-        We may update this Privacy Policy when Wavecore's features or legal obligations change. The revised policy will be posted on this page with an updated date.
-      </p>
-
-      <h2>Questions?</h2>
-      <p>
-        If you have questions, concerns, or requests regarding this Privacy Policy or Wavecore's handling of information, contact us at
-        <a href="mailto:wavecoresupport@gmail.com">wavecoresupport@gmail.com</a>.
-      </p>
-
-      <a class="back-link" href="index.html">← Back to Support</a>
+  <main id="main" class="page" tabindex="-1">
+    <div class="lead">
+      <h1>Privacy policy</h1>
+      <p class="quiet">Last changed on <time datetime="2027-01-01">January 1, 2027</time></p>
+        <p>This policy is about the app Wavecore for iPhone and iPad and this website. Both are published by Alien Dept. (“we”).</p>
+        <p>Wavecore plays and organizes your music on your device. It has no account, no advertising, and no tracking, and it never sends your audio files to us. In a few cases, described below, other companies get some data: for crash reports, for searches that you start, for visualizer presets, and for purchases.</p>
     </div>
-  </div>
+
+    <nav class="topics glass" aria-labelledby="topics">
+      <h2 id="topics">On this page</h2>
+      <ul>
+        <li><a href="#device">What stays on your device</a></li>
+        <li><a href="#crashes">Crash reports</a></li>
+        <li><a href="#searches">Searches that you start</a></li>
+        <li><a href="#visualizer">Visualizer presets</a></li>
+        <li><a href="#updates">Looking for updates</a></li>
+        <li><a href="#purchases">Purchases</a></li>
+        <li><a href="#reports">Emails and diagnostic reports</a></li>
+        <li><a href="#delete">Deleting your data</a></li>
+        <li><a href="#website">This website</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#changes">Changes and contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="text glass">
+      <section aria-labelledby="device">
+        <h2 id="device">What stays on your device</h2>
+        <p>Wavecore stores the following on your iPhone or iPad. We cannot see any of it.</p>
+        <ul>
+          <li><strong>Your music:</strong> copies of the files that you import, with their tags, covers, and lyrics.</li>
+          <li><strong>What you do with it:</strong> playlists, favorites, and the listening statistics with their history.</li>
+          <li><strong>Settings:</strong> all options, equalizer presets, and the presets you have downloaded for the visualizer.</li>
+        </ul>
+        <p>Your files leave the app only when you export or share them. Backups that you make of your device can contain these data as well.</p>
+      </section>
+
+      <section aria-labelledby="crashes">
+        <h2 id="crashes">Crash reports</h2>
+        <p>If Wavecore crashes or runs into a serious error, it sends a report through Firebase Crashlytics, a service by Google. A report can contain where in the code the error happened, the state of the app and a short technical log, the time, the versions of Wavecore and iOS, the model of your device, and a number that Firebase creates for this installation. It contains no audio files.</p>
+        <p>We use these reports only to find and correct errors, never for advertising or tracking. Google processes and keeps them for us, see <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+        <p><strong>You can turn this off</strong> in Settings &gt; About &gt; Send Crash Reports. It is on at first.</p>
+      </section>
+
+      <section aria-labelledby="searches">
+        <h2 id="searches">Searches that you start</h2>
+        <ul>
+          <li><strong>Tags and covers:</strong> if you search for them, Wavecore sends the title, artist, or album, and a country to Apple’s iTunes search.</li>
+          <li><strong>Lyrics:</strong> if you search for lyrics, Wavecore opens a Google search with the artist and title in your browser.</li>
+        </ul>
+        <p>Your audio file is never sent. See the privacy policies of <a href="https://www.apple.com/legal/privacy/">Apple</a> and <a href="https://policies.google.com/privacy">Google</a>.</p>
+      </section>
+
+      <section aria-labelledby="visualizer">
+        <h2 id="visualizer">Visualizer presets</h2>
+        <p>When you look through the visualizer’s presets, or download some, Wavecore loads their preview pictures and the presets from GitHub. GitHub sees your IP address and which files are loaded. Nothing about your music is sent. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement of GitHub</a>.</p>
+      </section>
+
+      <section aria-labelledby="updates">
+        <h2 id="updates">Looking for updates</h2>
+        <p>At most once a day, Wavecore asks Apple’s App Store whether there is a newer version. It sends the number of the app, your country, and the language of the app.</p>
+      </section>
+
+      <section aria-labelledby="purchases">
+        <h2 id="purchases">Purchases</h2>
+        <p>Wavecore Pro and the themes are bought through the App Store. Apple handles the payment. The app learns from Apple which purchases are active. We get neither your name nor any payment details, only reports about purchases, for example by country. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store &amp; Privacy</a> by Apple.</p>
+      </section>
+
+      <section aria-labelledby="reports">
+        <h2 id="reports">Emails and diagnostic reports</h2>
+        <p>If you write to us, we get your address and what you write or attach. You can also create a diagnostic report in the app. It contains the versions of the app and iOS, the model of your device, settings, and recent technical logs. It is sent only if you send it yourself.</p>
+        <p>We use this to answer you and to solve the problem, and for nothing else. We do not pass it on, unless the law requires it. Our mailboxes, aliendept.studio@gmail.com and wavecoresupport@gmail.com, are at Gmail, so Google stores and processes these emails for us. If you want us to delete yours, write to us and we do it.</p>
+      </section>
+
+      <section aria-labelledby="delete">
+        <h2 id="delete">Deleting your data</h2>
+        <ul>
+          <li><strong>Statistics:</strong> Settings &gt; Library clears the listening history, and turns statistics off.</li>
+          <li><strong>Music:</strong> delete songs in the library.</li>
+          <li><strong>Everything:</strong> delete the app. iOS then removes everything that Wavecore has stored on the device. Files that you have exported stay.</li>
+        </ul>
+        <p>Crash reports are deleted by Google after the time that Firebase sets for them.</p>
+      </section>
+
+      <section aria-labelledby="website">
+        <h2 id="website">This website</h2>
+        <p>These pages have no cookies and no analytics, and load nothing from other servers. A script draws the moving background in your browser. It stores nothing and sends nothing. They are kept at GitHub Pages. GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs the IP addresses of visitors</a> for security, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement of GitHub</a>.</p>
+      </section>
+
+      <section aria-labelledby="children">
+        <h2 id="children">Children</h2>
+        <p>Wavecore is not made for children in particular and does not ask for an age. What this page says holds for everyone who uses it.</p>
+      </section>
+
+      <section aria-labelledby="changes">
+        <h2 id="changes">Changes and contact</h2>
+        <p>If a new version of Wavecore handles data in another way, we change this page. The date at the top says when that was the last time.</p>
+        <p>For questions about privacy, write to Alien Dept. at <a href="mailto:aliendept.studio@gmail.com">aliendept.studio@gmail.com</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <p>© 2027 Alien Dept.</p>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="mailto:aliendept.studio@gmail.com">aliendept.studio@gmail.com</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="glass.js?v=4"></script>
+  <span id="end"></span>
 </body>
 </html>
